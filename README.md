@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1927-sum-game](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2029-stone-game-ix) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1927-sum-game](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1927-sum-game) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1872-stone-game-viii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3534-path-existence-queries-in-a-graph-ii) |
