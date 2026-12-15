@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1882-process-tasks-using-servers) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [1992-find-all-groups-of-farmland](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1267-count-servers-that-communicate) |
 | [1301-number-of-paths-with-max-score](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1301-number-of-paths-with-max-score) |
+| [1992-find-all-groups-of-farmland](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -290,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/2685-count-the-number-of-complete-components) |
