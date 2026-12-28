@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Greedy
 |  |
 | ------- |
@@ -369,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/utkarshkulkarni45/Leetcode-Questions-Solved/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
